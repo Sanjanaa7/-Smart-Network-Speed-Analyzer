@@ -1,5 +1,8 @@
 # 📡 Smart Network Speed Analyzer
 
+[🇻🇳 Tiếng Việt](README_VI.md)
+
+
 **Smart Network Speed Analyzer** is a Python-based desktop app that measures your internet performance in real-time. It captures **ping**, **download**, and **upload** speeds, calculates an **Internet Health Score**, logs data automatically, and visualizes performance trends using beautiful dark-themed graphs.
 
 ---
